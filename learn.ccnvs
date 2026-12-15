@@ -1,0 +1,69 @@
+{
+  "format": "ccnvs",
+  "version": 1,
+  "name": "learn",
+  "camera": {
+    "zoom": 1.1696748517081077,
+    "x": 7316.744845844145,
+    "y": -513.2445815128208
+  },
+  "elements": [
+    {
+      "id": "913275qk0b9a",
+      "type": "widget",
+      "kind": "agent",
+      "x": 474.15964092204285,
+      "y": 383.3920010041968,
+      "w": 540,
+      "h": 380,
+      "z": 13231,
+      "title": "Learn app large file uploads",
+      "cwd": "/Users/jasonpitchford/Dev/learn",
+      "sessionId": "0752ec3b-b245-409e-8fe1-c3b59b2d34ab",
+      "cli": "claude",
+      "agentStarted": true
+    },
+    {
+      "id": "lgdnond2uyrv",
+      "type": "widget",
+      "kind": "terminal",
+      "x": -2299.12109375,
+      "y": 549.37890625,
+      "w": 520,
+      "h": 340,
+      "z": 13245,
+      "title": "terminal",
+      "cwd": "/Users/jasonpitchford/Dev/learn"
+    },
+    {
+      "id": "wsm8fb495n6x",
+      "type": "widget",
+      "kind": "agent",
+      "x": -384.1806214123517,
+      "y": 493.88997831948876,
+      "w": 540,
+      "h": 380,
+      "z": 13230,
+      "title": "Animated DSA explanations for code",
+      "cwd": "/Users/jasonpitchford/Dev/learn",
+      "sessionId": "639e09ed-9a37-4504-bffc-a4f26ae97b9a",
+      "cli": "claude",
+      "agentStarted": true
+    },
+    {
+      "id": "zhb1l6xlyvk1",
+      "type": "widget",
+      "kind": "agent",
+      "x": -3485.2053541650725,
+      "y": 758.763307933167,
+      "w": 540,
+      "h": 380,
+      "z": 13247,
+      "title": "Git push and release",
+      "cwd": "/Users/jasonpitchford/Dev/learn",
+      "sessionId": "2c1d3d09-b429-44cc-95b9-3c601de9d90e",
+      "cli": "claude",
+      "agentStarted": true
+    }
+  ]
+}

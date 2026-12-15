@@ -1,0 +1,17 @@
+{
+  "name": "learn",
+  "private": true,
+  "scripts": {
+    "setup": "cd server && bun install && cd ../web && bun install && cd ../desktop && bun install",
+    "dev": "bun run --filter '*' dev",
+    "build": "cd web && bun run build",
+    "start": "cd web && bun run build && cd ../server && bun src/index.ts",
+    "build:sidecar": "bun build --compile --minify server/src/index.ts --outfile desktop/src-tauri/binaries/learn-server-$(rustc -vV | sed -n 's/host: //p')",
+    "app": "bun run build && bun run build:sidecar && cd desktop && bunx tauri build",
+    "app:dev": "bun run build && bun run build:sidecar && cd desktop && bunx tauri dev"
+  },
+  "workspaces": [
+    "server",
+    "web"
+  ]
+}
